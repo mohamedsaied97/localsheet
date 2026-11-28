@@ -1,8 +1,8 @@
 # 📊 LocalSheet — Local-First Spreadsheet Auditor
 
-**LocalSheet** is a 100% client-side web application for spreadsheet auditing, reconciliation, entity lifecycle tracing, and smart multi-column matching. Built to replace complex Excel workflows (`VLOOKUP`, `XLOOKUP`, `Power Query`) with a fast, intuitive interface—**your files never leave your device**.
+**LocalSheet** is a 100% client-side web application for spreadsheet auditing, reconciliation, entity lifecycle tracing, and smart multi-column matching. Built to replace complex Excel workflows (`VLOOKUP`, `XLOOKUP`, `Power Query`) with a fast, zero-friction interface—**no sign-in required, and your files never leave your device**.
 
-🔗 **Live Demo:** [https://localsheet.vercel.app](https://localsheet.vercel.app)
+🔗 **Live Demo:** [https://localsheet-eight.vercel.app](https://localsheet-eight.vercel.app)
 
 ---
 
@@ -29,14 +29,18 @@
 
 ### 4. Smart Import Engine (Mini Power Query)
 - **Auto-Unmerge:** Automatically fills merged cells so headers and values aren't lost.
-- **2D Table Detection:** Detects multiple tables per sheet—both stacked vertically and placed side-by-side horizontally—with Excel range coordinates (e.g., `A1:Y12`).
-- **Multi-Sheet Append:** Stack all sheets in a workbook into a single unified dataset with a `_Source_Sheet` column.
+- **2D Table Detection:** Detects any number of tables per sheet—both stacked vertically and placed side-by-side horizontally—with Excel range coordinates (e.g., `A1:Y12`).
+- **Multi-Sheet & Multi-Table Append:** Stack all sheets or multiple selected tables into a single unified dataset with `_Source_Sheet` and `_Source_Table` columns.
 - **Custom Header Row & 2-Row Merged Headers:** Click any row to set it as the header or combine parent/child header rows.
+
+### 5. Seamless UX & Built-in Sample Data
+- **Persistent Workspace:** Switching between tabs keeps all uploaded files, mappings, and results intact until you clear them.
+- **One-Click Sample Data:** Test all 3 modes immediately using built-in global sample datasets.
 
 ---
 
 ## 🔒 Privacy & Performance
-- **100% Client-Side:** All parsing, matching, and Excel generation happen locally in your browser using `ArrayBuffer` and SheetJS. Zero backend, zero file uploads.
+- **100% Client-Side:** All parsing, matching, and Excel generation happen locally in your browser using `ArrayBuffer` and SheetJS. Zero backend, zero accounts, zero file uploads.
 - **Built for Scale:** Uses `Map`-based $O(N)$ indexing and paginated tables to handle tens of thousands of rows smoothly.
 
 ---
